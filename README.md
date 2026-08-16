@@ -1,16 +1,64 @@
-# React + Vite
+## Descripción
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ChatApp es una aplicación web sencilla inspirada en aplicaciones de mensajería. Permite visualizar contactos y conversaciones, buscar chats y agregar nuevos contactos mediante un formulario.
 
-Currently, two official plugins are available:
+El proyecto fue desarrollado utilizando React y React Router, aplicando estados y contexto para compartir información entre diferentes componentes y páginas.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Funcionalidades
 
-## React Compiler
+- Página de inicio.
+- Visualización de conversaciones.
+- Búsqueda de conversaciones mediante parámetros de URL.
+- Selección de una conversación.
+- Visualización de una conversación simulada.
+- Visualización de contactos.
+- Formulario para agregar nuevos contactos.
+- Actualización de contactos y conversaciones mediante estado compartido.
+- Diseño responsive.
+- Navegación entre páginas mediante React Router.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tecnologías utilizadas
 
-## Expanding the ESLint configuration
+- React
+- Vite
+- React Router
+- JavaScript
+- HTML
+- CSS
+- Git / GitHub
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Conceptos utilizados
+
+Durante el desarrollo se aplicaron diferentes conceptos :
+
+- Componentes de React.
+- `useState`.
+- `useContext`.
+- `createContext`.
+- Formularios.
+- React Router.
+- Parámetros de búsqueda mediante `useSearchParams`.
+- Renderizado de listas mediante `.map()`.
+- Filtrado de información mediante `.filter()`.
+- Diseño responsive mediante CSS.
+- HTML semántico y aspectos básicos de accesibilidad.
+
+## Estructura del proyecto
+
+```text
+src/
+├── components/
+│   └── Navbar.jsx
+│
+├── context/
+│   └── ChatContext.jsx
+│
+├── pages/
+│   ├── Home.jsx
+│   ├── Chats.jsx
+│   ├── Contacts.jsx
+│   └── AddContact.jsx
+│
+├── App.jsx
+├── index.css
+└── main.jsx
